@@ -37,7 +37,7 @@ nav a:hover{
 }
 
 .section1{
-    background-image: url(/assets/Fondo.png);
+    background-image: url(../assets/Fondo.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -784,8 +784,8 @@ h2{
 }
                             /* section 4 */             
 .section4{
-    padding: 0%  5%  4% 5%;
-    column-gap: 5px;
+    padding: 0%  4%  4% 6%;
+    column-gap: 3px;
     row-gap: 5px;
 }
 
