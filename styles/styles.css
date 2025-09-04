@@ -1,0 +1,806 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family:sans-serif ;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(7, 7, 7, 0.4);
+    height: 130px;
+    align-items: center;
+    padding: 0% 20% 0% 17%;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.heazul{
+    color: #4BBDEE ;
+}
+
+nav a{
+    text-decoration: none;
+    padding-left: 25px;
+    color: white;
+    font-size: 10px ;
+}
+
+nav a:hover{ 
+    color: #4BCAFF;
+}
+
+.homeh{
+    color: #4BBDEE;
+    border: solid 3px #4BBDEE ;
+    padding: 5px 10px;
+}
+
+.section1{
+    background-image: url(/assets/Fondo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color:white;
+    padding-bottom: 250px;
+}   
+    
+.contens1{
+    justify-items: center;
+}
+
+.texArriba{
+    margin-top: 250px;
+    padding: 7px;
+}
+
+h1{
+    font-size: 30px;
+    background-color: rgba(7, 7, 7, 0.4);
+    margin-top: 10px;
+    padding: 7px;
+}
+
+                                     /* Secton 2 */
+.section2{
+    background-color: #4BCAFF;
+    display: grid;
+    grid-template-columns: repeat( 4, 1fr);
+    gap: 30px;
+    padding: 10%  17%  5% 17%;
+    color: white;
+}
+
+.titus2{
+    padding: 15px 0px;
+}
+
+.texts2{
+    font-size: 10px;
+    line-height: 1.8;
+}
+                                    /* section 3 */
+.section3{
+    display: flex;
+    justify-content: space-between;
+    padding: 4%  17%  4% 17%;
+}             
+
+.navs3{
+    color: black;
+    padding-left: 50px;
+    font-weight: bold;
+}
+
+.navas3{
+    color: #4BCAFF;
+    border: solid 3px #4BBDEE ;
+    padding: 4px 12px;
+}
+
+.linea{
+    background-color: rgb(9, 9, 9);
+    height: 3px;
+    width: 32%;
+}
+                                   /*secton 4 */
+.section4{
+    display: grid;
+    grid-template-columns: repeat( 4, 1fr);
+    padding: 0%  17%  4% 17%;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+
+.section4 img{
+    width: 230px;
+}
+                                 /* section 5*/
+.section5{
+    background-color: #515F67;
+    display: grid;
+    grid-template-columns: repeat( 2, 1fr);
+    padding: 4%  17%  5% 17%;
+    color: white;
+    gap: 10%;
+}
+
+h3{
+    font-size: 23px;
+    font-weight:100;
+}
+
+.lineas5{
+    background-color: white;
+    height: 2px;
+    width: 10%;
+    margin-bottom: 30px;
+}
+
+.texts51{
+    font-size: 12px;
+    width: 90%;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.texts5{
+    font-size: 12px;
+    width: 90%;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.imgs5{
+    width: 100%;
+}
+
+.buttons5{
+    padding: 10px 35px ;
+    background: transparent;
+    color: #393e3e;
+    border: solid 3px #393e3e;
+    font-weight: bold;
+}
+                                     /* section 6 */
+.section6{
+    background-color: #4BCAFF;
+    color:white;
+    padding: 4%  17%  4% 17%;
+}
+
+.part1s6{
+    display:flex;
+    justify-content: space-between;
+    font-size: 23px;
+}
+
+.lineas6{
+    background-color: white;
+    height: 2px;
+    width: 40%;
+    margin-bottom: 30px;
+}
+
+.texts6{
+    font-size: 22px;
+    width: 100%;
+    line-height: 2;    
+}
+
+.negrillas6{
+    font-weight: bold;
+}
+                                        /* section 7*/
+.section7{
+    background-image: url(../assets/bg_whoIs.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 4%  17%  4% 17%;
+    display: grid;
+    grid-template-columns: repeat( 2, 1fr);
+    font-size: 12px;
+    gap: 39px;
+    line-height: 1.8;;
+}
+.logoss7{
+    display: grid;
+    grid-template-columns: repeat( 4, 1fr);
+    width: 60%;
+    margin-bottom: 60px;
+}
+
+.logoss7 img{
+    width: 55px;
+}
+
+.titus7{
+    font-size: 25px;
+}
+
+.lineas7{
+    background-color: white;
+    height: 2px;
+    width: 9%;
+    margin-bottom: 30px;
+}
+
+.text1s7{
+    margin-bottom: 15px  ;
+}
+
+.text3s7{
+    margin-top: 75px;
+    margin-bottom: 20px;
+}
+                                    /* section 8*/
+.section8{
+    padding: 4%  17%  4% 17%;
+}
+
+.part1s8{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titus8{
+    font-size: 20px;
+}
+
+.lineas8{
+    background-color: black;
+    height: 2px;
+    width: 25%;
+    margin-bottom: 15px;
+}
+
+.imgs8{
+    width: 60px;
+}
+
+.texts8{
+    font-size: 22px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.s8azul{
+    color:#4BCAFF;
+    font-size: 12px;
+    font-weight: bold;
+}
+                          /* section 9 */
+.section9{
+    background-image: url(../assets/bg_contact.png);
+    background-size: cover;
+    padding: 4%  17%  4% 17%;
+    color: white;
+}
+
+.fomularios9{
+    display: grid;
+    grid-template-columns: repeat( 2, 1fr);
+    grid-template-rows: repeat( 3,);
+
+}
+
+.titus9{
+    font-size: 23px;
+}
+
+.linea9{
+    background-color: white;
+    height: 2px;
+    width: 4%;
+}
+
+.titulos9{
+    font-size: 10px;
+    font-weight: bold;
+    margin: 30px 0 5px 0px;
+}
+
+.names9{
+    background: transparent;
+    width: 80%;
+    padding: 14px;
+    border: solid 2px white;
+}
+
+.texts9{
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 40px;
+}
+
+.text2s9{
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 23px;
+}
+
+.formularioTexto{
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+}
+
+.formutexts9{
+    width: 100%;
+    background: transparent;
+    border: solid 2px white;
+    height: 170px;
+}
+
+.buttons9{
+    background-color: #4BCAFF;
+    color: white;
+    padding: 15px 120px;
+    border: none;
+    margin-top: 30px;
+}
+                                 /* FOOTER */
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 4%  17%  4% 17%;
+    background-color:#353F47;
+    color: #47545C
+}
+
+.navfooter{
+    color: #47545C;
+    padding: 0px 10px;
+}
+.navfooter:not(:last-child){
+    border-right: 1px solid #47545C;
+}
+
+.navfooter:hover{
+    color:white;
+}
+                                            /*        RESPONSING            */
+@media(max-width: 1279px){
+
+header{
+    height: 110px;
+    padding: 0% 14% 0% 14%;
+}
+
+nav a{
+    padding-left: 15px;
+    font-size: 9px ;
+}
+                                             /* section 1 */
+.section1{
+    padding-bottom: 100px;
+}   
+
+.texArriba{
+    margin-top: 100px;
+    padding: 7px;
+}
+
+h1{
+    font-size: 20px;
+}
+                                        /* section 2 */ 
+.section2{
+    gap: 16px;
+    padding: 7%  10%  5% 10%;
+}
+
+.texts2{
+    font-size: 8px;
+} 
+                                        /* section 3*/ 
+h2{
+    font-size: 20px;
+}
+.section3{
+    padding: 4%  11%  4% 11%;
+}             
+
+.navs3{
+    padding-left: 25px;
+}
+
+                                     /*secton 4 */
+.section4{
+    padding: 0%  11%  4% 11%;
+    column-gap: 12px;
+    row-gap: 12px;
+}
+
+.section4 img{
+    width: 165px;
+}
+                                     /* section 5*/
+.section5{
+    padding: 4%  11%  5% 11%;
+    gap: 6%;
+}
+
+h3{
+    font-size: 18px;
+}
+
+.lineas5{
+    margin-bottom: 20px;
+}
+
+.texts51{
+    font-size: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.texts5{
+    font-size: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.imgs5{
+    width: 100%;
+    margin-top: 10px;
+    height: 90%;
+}
+
+.buttons5{
+    padding: 6px 20px ;
+    font-size: 10px;
+}
+
+                                        /*section 6 */ 
+.section6{
+    padding: 4%  11%  4% 11%;
+}
+
+.part1s6{
+    font-size: 20px;
+}
+
+.lineas6{
+    margin-bottom: 20px;
+}
+
+.texts6{
+    font-size: 16px;   
+}
+                                        /* section 7 */
+.section7{
+    padding: 4%  11%  4% 11%;
+    font-size: 10px;
+    gap: 30px;
+}
+.logoss7{
+    width: 60%;
+    margin-bottom: 60px;
+}
+
+.logoss7 img{
+    width: 40px;
+}
+
+.titus7{
+    font-size: 20px;
+}
+
+.lineas7{
+    margin-bottom: 20px;
+}
+
+.text1s7{
+    margin-bottom: 15px  ;
+}
+
+.text3s7{
+    margin-top: 56px;
+}
+                                        /* section 8 */
+.section8{
+    padding: 4%  11%  4% 11%;
+}
+
+.titus8{
+    font-size: 15px;
+}
+
+.lineas8{
+    margin-bottom: 18px;
+}
+
+.imgs8{
+    width: 40px;
+}
+
+.texts8{
+    font-size: 16px;
+}
+                                       /* section 9 */
+.section9{
+    padding: 4%  11%  4% 11%;
+}
+
+.names9{
+    width: 70%;
+    padding: 10px;
+}
+
+.texts9{
+    font-size: 10px;
+    margin-top: 40px;
+}
+
+.text2s9{
+    font-size: 10px;
+}
+
+.formutexts9{
+    height: 150px;
+}
+
+.buttons9{
+    padding: 13px 80px;
+    font-size: 10px;
+}
+}
+                                        /* RESPONSING 920 */
+@media(max-width: 920px){
+
+                                         /*secton 4 */
+.section4{
+    padding: 0%  11%  4% 11%;
+    column-gap: 10px;
+    row-gap: 10px;
+}
+
+.section4 img{
+    width: 140px;
+}
+}
+
+@media(max-width: 768px){
+header{
+    height: 80px;
+    padding: 0% 8% 0% 8%;
+    font-size: 17px;
+}
+
+nav a{
+    padding-left: 6px;
+    font-size: 9px ;
+}
+                              /*section 1*/
+.section1{
+    padding-bottom: 80px;
+}   
+
+.texArriba{
+    margin-top: 40px;
+    padding: 7px;
+}
+
+h1{
+    font-size: 14px;
+}
+                            /* section 2 */
+.section2{
+    grid-template-columns: repeat( 2, 1fr);
+    grid-template-rows: auto;
+    gap: 30px;
+    padding: 10%  8%  5% 11%;
+}
+
+.titus2{
+    padding: 12px 0px;
+}
+
+                            /* section 3 */
+h2{
+    font-size: 20px;
+}
+.section3{
+    padding: 4%  8%  4% 8%;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+.contendors3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.linea{
+    width: 10%;
+    margin-right: 18%;
+}
+                             /* section 4*/
+.section4{
+    padding: 0%  8%  4% 8%;
+    column-gap: 10px;
+    row-gap: 10px;
+}
+
+.section4 img{
+    width: 90px;
+}
+                             /* section 5*/ 
+.section5{
+    padding: 8%  8%  9% 8%;
+    grid-template-columns: repeat( 1, 1fr);
+    grid-template-rows:auto;
+    gap: 6%;
+
+}
+
+.imgs5{
+    width: 100%;
+    margin-top: 5px;
+    height: 90%;
+}
+                             /* section 6 */
+.section6{
+    padding: 4%  8%  4% 8%;
+}
+
+.part1s6{
+    font-size: 15px;
+}
+
+.lineas6{
+    margin-bottom: 20px;
+}
+
+.texts6{
+    font-size: 10px;   
+}
+                              /* section 7 */ 
+.section7{
+    padding: 4%  8%  4% 8%;
+    grid-template-columns: repeat( 1, 1fr);
+    font-size: 10px;
+}
+.logoss7{
+    width: 60%;
+    margin-bottom: 10px;
+}
+.titus7{
+    font-size: 20px;
+}
+
+.lineas7{
+    margin-bottom: 20px;
+}
+
+.text1s7{
+    margin-bottom: 20px  ;
+}
+
+.text3s7{
+    margin-top: 0px;
+}
+                                /* section 8 */ 
+.section8{
+    padding: 4%  8%  4% 8%;
+}
+
+.titus8{
+    font-size: 15px;
+}
+
+.texts8{
+    font-size: 12px;
+}
+                               /* section 9 */
+.section9{
+    padding: 4%  8%  4% 8%;
+}
+
+.linea9{
+    width: 10%;
+}
+.fomularios9{
+    display: block;
+}
+
+.names9{
+    width: 70%;
+    padding: 5px;
+}
+
+.texts9{
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+.text2s9{
+    font-size: 10px;
+}
+
+.formutexts9{
+    height: 100px;
+}
+
+.buttons9{
+    padding: 13px 70px;
+}
+                                /* FOOTER */
+footer{
+    padding: 4%  8%  4% 8%;
+}
+}
+
+@media(max-width: 480px){
+header{
+    height: 60px;
+    padding: 0% 4% 0% 5%;
+    font-size: 13px;
+}
+
+nav a{
+    padding-left: 5px;
+    font-size: 7px ;
+}
+.homeh{
+    padding: 3px 8px;
+}
+                               /* section 1*/
+.section1{
+    padding-bottom: 40px;
+}   
+
+.texArriba{
+    margin-top: 15px;
+    padding: 7px;
+}
+
+h1{
+    font-size: 11px;
+}
+                               /* section 2 */
+.section2{
+    gap: 16px;
+    padding: 7%  5%  5% 8%;
+}
+
+.texts2{
+    font-size: 8px;
+}
+                              /* section 3 */
+h2{
+    font-size: 20px;
+}
+.section3{
+    padding: 4%  5%  4% 5%;
+}
+
+.linea{
+    width: 14%;
+    margin-right: 24%;
+}
+                            /* section 4 */             
+.section4{
+    padding: 0%  5%  4% 5%;
+    column-gap: 5px;
+    row-gap: 5px;
+}
+
+.section4 img{
+    width: 70px;
+}
+                            /* section 9*/
+.linea9{
+    width: 13%;
+}
+                           /*FOOTER*/
+.copyfooter{
+    font-size: 13px;
+}
+}
+
+
+
